@@ -1,0 +1,120 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+
+body {
+    font-size: 1.6rem;
+    background: oklch(60.642% 0.13948 257.358);
+    color: #fff;
+}
+
+header {
+    padding-block: 2rem;
+    text-align: center;
+}
+
+fieldset {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+
+    input {
+        display: block;
+        margin-top: .7rem;
+        padding: .5rem;
+        border-radius: 1rem;
+        border: none;
+        color: oklch(58.5% 0.233 277.117); /*muda a cor aq*/
+    }
+
+    input:focus {
+        outline: 2px solid oklch(12.9% 0.042 264.695); /*muda a cor aq*/
+        
+        
+    }
+
+    input::placeholder {
+        color: oklch(44.6% 0.043 257.281); /*muda a cor aq*/
+
+    }
+
+    div {
+        margin-bottom: 1rem;
+    }
+
+    input[type=file]{
+        color: #fff;
+    }
+
+    input[type=checkbox],
+    input[type=radio]{
+        display: inline-block;
+        outline: none;
+    }
+
+}
+
+fieldset:nth-of-type(2) > div{
+    margin-bottom: 2rem;
+    
+    h2{
+        margin-bottom: 1rem;
+    }
+
+     textarea{
+        display: block;
+        margin-top: 1rem;
+        border-radius: 1rem;
+        border: none;
+        outline: none;
+        padding: 1rem;
+        resize: none;
+    }
+    }
+
+    textarea:focus{
+        outline: 2px solid oklch(12.9% 0.042 264.695); /*muda a cor aq*/
+    }
+
+    select{
+        padding: .8rem;
+        border-radius: 1rem;
+        border: none;
+        outline: none;
+    }
+    
+    button{
+        margin-bottom: 2rem;
+        padding: .6rem 1rem;
+        background: oklch(39.8% 0.07 227.392); /*muda a cor aq*/
+        border: none;
+        border-radius: 1rem;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.6rem;
+    }
+
+    button:hover{
+        background: oklch(52% 0.105 223.128); /*muda a cor aq*/
+        transition: ease-in-out .3s;
+        cursor: pointer;
+    }
+    @media(max-width: 768px){
+        #page{
+            padding-inline: 2rem;
+        }
+    }
